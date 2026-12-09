@@ -6,6 +6,8 @@ to /output/entry.txt for make.fun's "The One-Sentence Debugging Rule"
 bounty. Standard library only, no network, no input files.
 """
 
+# A repro you can run on demand is the whole diagnosis; everything after it is just typing.
+
 import os
 
 RULE = (
